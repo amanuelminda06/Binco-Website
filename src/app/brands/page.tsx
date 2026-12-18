@@ -13,6 +13,8 @@ const cards = [
   { title: "Local Favorites", subtitle: "Made for Ethiopia", body: "We proudly distribute beloved Ethiopian brands that bring people together — from everyday refreshment to celebrations." },
   { title: "International Icons", subtitle: "World-class quality", body: "Global names you trust, handled with the same cold-chain care and delivered reliably to every market we serve." },
   { title: "Something for Everyone", subtitle: "Beer, malt, water & more", body: "From lagers and non-alcoholic malt to spring water, our portfolio covers every taste and occasion." },
+  { title: "Always Cold", subtitle: "Cold-chain handled", body: "Every product is stored and transported in temperature-controlled conditions so it reaches you fresh." },
+  { title: "Delivered Reliably", subtitle: "On time, every time", body: "Our routes and depots are built to keep shelves stocked and customers served without delay." },
 ];
 
 export default function BrandsPage() {

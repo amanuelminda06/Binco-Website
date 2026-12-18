@@ -252,6 +252,8 @@ export const aboutOverview: PageSection = {
     { title: "Our Story", subtitle: "Family-owned since day one", body: "What began as a small family operation has grown into one of Ethiopia's most trusted beverage distribution networks — without ever losing the personal care that started it all." },
     { title: "Our Mission", subtitle: "Delivering refreshment, reliably", body: "We connect leading beverage brands with retailers and communities through a cold-chain network built for consistency, speed, and quality." },
     { title: "Our Values", subtitle: "Care in every delivery", body: "We believe in doing right by our people, our partners, and our communities. Reliability, respect, and responsibility guide every route we run." },
+    { title: "Our People", subtitle: "850+ strong", body: "From drivers and warehouse teams to sales and support, our people are the heart of Binco — showing up every day with pride and care." },
+    { title: "Our Promise", subtitle: "Quality you can trust", body: "Every bottle we deliver carries our name. We protect quality with cold-chain handling, on-time routes, and service you can count on." },
   ],
 };
 
@@ -265,6 +267,7 @@ export const whatWeDo: PageSection = {
     { title: "Warehousing & Inventory", subtitle: "Organized for speed", body: "Regional depots positioned near key markets let us stock smarter, pick faster, and deliver on time — every day." },
     { title: "Retail & On-Premise Delivery", subtitle: "Right where you need us", body: "We serve 9,500+ customers — from neighborhood shops to hotels and restaurants — with dependable routes and friendly service." },
     { title: "Partner Support", subtitle: "Growing together", body: "We work hand-in-hand with brand partners on visibility, merchandising, and market reach to grow share sustainably." },
+    { title: "Market Coverage", subtitle: "Nationwide reach", body: "With 14 depots and a growing fleet, we reach urban centers and emerging markets across Ethiopia with consistency." },
   ],
 };
 
@@ -276,6 +279,7 @@ export const distributorsPage: PageSection = {
   cards: [
     { title: "Regional Depots", subtitle: "14 depots nationwide", body: "Strategically located depots keep our products close to market, reducing lead times and protecting cold-chain integrity." },
     { title: "Fleet & Routes", subtitle: "Built for Ethiopia", body: "Our growing fleet runs daily routes across cities and regions, reaching urban centers and emerging markets alike." },
+    { title: "Cold-Chain Fleet", subtitle: "Quality in motion", body: "Temperature-controlled transport protects every product, so customers receive beverages in perfect condition." },
     { title: "Partner With Us", subtitle: "Become a distributor", body: "We're always looking for committed partners. If you want to distribute leading beverage brands in your area, get in touch.", linkLabel: "Contact us", linkHref: "/contact" },
   ],
 };
@@ -289,6 +293,7 @@ export const bincoCaresPage: PageSection = {
     { title: "Clean Water Access", subtitle: "Solar-powered stations", body: "We fund and build solar-powered community water stations along our routes, bringing clean water closer to families." },
     { title: "Cold Storage for Communities", subtitle: "Reducing waste", body: "We support community cold-storage initiatives that help local businesses preserve goods and reduce spoilage." },
     { title: "Local Jobs & Training", subtitle: "Opportunity on every route", body: "We invest in people — creating jobs, providing training, and building careers for Ethiopians across our network." },
+    { title: "Community Partnerships", subtitle: "Stronger together", body: "We work with local leaders and municipalities to support initiatives that make a lasting difference in the communities we serve." },
   ],
 };
 
@@ -301,6 +306,7 @@ export const careersPage: PageSection = {
     { title: "Grow With Us", subtitle: "Learning & development", body: "We invest in training and clear growth paths so every team member can build a lasting career." },
     { title: "A Team That Cares", subtitle: "Family-owned culture", body: "At Binco, you're not a number. We support each other and celebrate wins together." },
     { title: "Make an Impact", subtitle: "Work that matters", body: "Every delivery you help make supports businesses and communities across Ethiopia." },
+    { title: "Stability & Opportunity", subtitle: "Build your future", body: "With a growing national network, Binco offers stable work and real opportunities to advance across roles and regions." },
   ],
 };
 
@@ -313,5 +319,6 @@ export const contactPage: PageSection = {
     { title: "Visit Us", subtitle: "Head Office", body: "Bole Road, Addis Ababa, Ethiopia. Come by and say hello." },
     { title: "Call or Email", subtitle: "We're here to help", body: "Phone: +251 11 000 0000\nEmail: info@binco.example" },
     { title: "Partner With Binco", subtitle: "Distribution & supply", body: "Interested in carrying our brands or partnering on distribution? Send us a message and we'll get back to you." },
+    { title: "Fast Response", subtitle: "We follow up", body: "Send us a message and our team will get back to you quickly with the information or support you need." },
   ],
 };

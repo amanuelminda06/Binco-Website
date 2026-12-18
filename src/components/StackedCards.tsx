@@ -29,10 +29,10 @@ export default function StackedCards({ cards }: { cards: PageCard[] }) {
   // phases: 0..0.35 unstack/spread, 0.35..1 slide sideways
   const spread = Math.min(progress / 0.35, 1);
   const slide = progress <= 0.35 ? 0 : (progress - 0.35) / 0.65;
-  const maxSlide = Math.max(0, (cards.length - 1) * 340);
+  const maxSlide = Math.max(0, (cards.length - 1) * 360);
 
   return (
-    <div ref={sectionRef} className="relative bg-light-surface-container-low border-y border-light-outline-variant" style={isDesktop ? { height: `${Math.max(2, cards.length) * 75}vh` } : undefined}>
+    <div ref={sectionRef} className="relative bg-light-surface-container-low border-y border-light-outline-variant" style={isDesktop ? { height: `${Math.max(2, cards.length) * 80}vh` } : undefined}>
       {/* Desktop/tablet sticky experience */}
       <div className="hidden md:flex sticky top-0 h-screen items-center overflow-hidden">
         <div className="max-w-7xl mx-auto px-gutter-xl w-full">
@@ -48,7 +48,7 @@ export default function StackedCards({ cards }: { cards: PageCard[] }) {
               const stackScale = 1 - i * 0.03;
               const stackRot = i * 0.6;
               // spread state: laid out in a row
-              const rowX = i * 360;
+              const rowX = i * 380;
               const rowY = 0;
               const x = stackX + (rowX - stackX) * spread - (maxSlide * slide);
               const y = stackY + (rowY - stackY) * spread;

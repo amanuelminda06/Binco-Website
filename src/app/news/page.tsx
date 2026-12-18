@@ -14,6 +14,7 @@ const cards = [
   { title: "Operations", subtitle: "Growing our reach", body: "New depots, smarter routes, and investments that bring us closer to customers across Ethiopia." },
   { title: "Binco Cares", subtitle: "Community first", body: "Stories of impact — from clean water access to local jobs and community resilience." },
   { title: "People & Careers", subtitle: "Our team", body: "The people behind every delivery and the opportunities to grow with Binco." },
+  { title: "Partnerships", subtitle: "Growing together", body: "How we work with brands and retailers to bring great products to more customers." },
 ];
 
 export default function NewsPage() {
