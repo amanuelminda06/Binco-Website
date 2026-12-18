@@ -10,11 +10,11 @@ const hero = {
 };
 
 const cards = [
-  { title: "Local Favorites", subtitle: "Made for Ethiopia", body: "We proudly distribute beloved Ethiopian brands that bring people together — from everyday refreshment to celebrations." },
-  { title: "International Icons", subtitle: "World-class quality", body: "Global names you trust, handled with the same cold-chain care and delivered reliably to every market we serve." },
-  { title: "Something for Everyone", subtitle: "Beer, malt, water & more", body: "From lagers and non-alcoholic malt to spring water, our portfolio covers every taste and occasion." },
-  { title: "Always Cold", subtitle: "Cold-chain handled", body: "Every product is stored and transported in temperature-controlled conditions so it reaches you fresh." },
-  { title: "Delivered Reliably", subtitle: "On time, every time", body: "Our routes and depots are built to keep shelves stocked and customers served without delay." },
+  { title: "Local Favorites", subtitle: "Made for Ethiopia", body: "We proudly distribute beloved Ethiopian brands that bring people together — from everyday refreshment to celebrations.", image: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=800&q=80" },
+  { title: "International Icons", subtitle: "World-class quality", body: "Global names you trust, handled with the same cold-chain care and delivered reliably to every market we serve.", image: "https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&w=800&q=80" },
+  { title: "Something for Everyone", subtitle: "Beer, malt, water & more", body: "From lagers and non-alcoholic malt to spring water, our portfolio covers every taste and occasion.", image: "https://images.unsplash.com/photo-1566633806327-68e152aaf26d?auto=format&fit=crop&w=800&q=80" },
+  { title: "Always Cold", subtitle: "Cold-chain handled", body: "Every product is stored and transported in temperature-controlled conditions so it reaches you fresh.", image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" },
+  { title: "Delivered Reliably", subtitle: "On time, every time", body: "Our routes and depots are built to keep shelves stocked and customers served without delay.", image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" },
 ];
 
 export default function BrandsPage() {

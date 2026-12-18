@@ -58,7 +58,7 @@ export default function StackedCards({ cards }: { cards: PageCard[] }) {
               return (
                 <article
                   key={i}
-                  className="absolute top-0 left-0 w-[320px] lg:w-[340px] h-[420px] bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between shadow-sm"
+                  className="absolute top-0 left-0 w-[320px] lg:w-[340px] h-[440px] bg-light-surface border border-light-outline-variant rounded-lg overflow-hidden flex flex-col shadow-sm"
                   style={{
                     transform: `translate(${x}px, ${y}px) scale(${scale}) rotate(${rot}deg)`,
                     transformOrigin: "top left",
@@ -66,20 +66,28 @@ export default function StackedCards({ cards }: { cards: PageCard[] }) {
                     transition: "box-shadow 200ms ease",
                   }}
                 >
-                  <div className="flex flex-col gap-gutter-md">
-                    <div className="flex items-center justify-between">
-                      <span className="font-mono text-mono-md text-bright-green">{String(i + 1).padStart(2, "0")}</span>
-                      {card.subtitle && <span className="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">{card.subtitle}</span>}
+                  {card.image && (
+                    <div className="h-[170px] w-full overflow-hidden bg-light-surface-container-low shrink-0">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img src={card.image} alt={card.title} className="w-full h-full object-cover" />
                     </div>
-                    <h3 className="font-headline text-headline-md text-deep-green text-balance">{card.title}</h3>
-                    <p className="font-body text-body-md text-light-on-surface-variant text-pretty whitespace-pre-line">{card.body}</p>
-                  </div>
-                  {card.linkLabel && card.linkHref && (
-                    <a href={card.linkHref} className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary mt-4">
-                      <span>{card.linkLabel}</span>
-                      <span className="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
-                    </a>
                   )}
+                  <div className="p-gutter-lg flex flex-col justify-between flex-1">
+                    <div className="flex flex-col gap-gutter-sm">
+                      <div className="flex items-center justify-between">
+                        <span className="font-mono text-mono-md text-bright-green">{String(i + 1).padStart(2, "0")}</span>
+                        {card.subtitle && <span className="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">{card.subtitle}</span>}
+                      </div>
+                      <h3 className="font-headline text-[22px] leading-[28px] text-deep-green text-balance">{card.title}</h3>
+                      <p className="font-body text-body-md text-light-on-surface-variant text-pretty whitespace-pre-line line-clamp-4">{card.body}</p>
+                    </div>
+                    {card.linkLabel && card.linkHref && (
+                      <a href={card.linkHref} className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary mt-3">
+                        <span>{card.linkLabel}</span>
+                        <span className="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                      </a>
+                    )}
+                  </div>
                 </article>
               );
             })}
@@ -94,21 +102,29 @@ export default function StackedCards({ cards }: { cards: PageCard[] }) {
         </div>
         <div className="flex gap-4 overflow-x-auto no-scrollbar snap-x snap-mandatory -mx-4 px-4 pb-2">
           {cards.map((card, i) => (
-            <article key={i} className="snap-start min-w-[82%] sm:min-w-[320px] bg-light-surface border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between min-h-[280px]">
-              <div className="flex flex-col gap-gutter-md">
-                <div className="flex items-center justify-between">
-                  <span className="font-mono text-mono-md text-bright-green">{String(i + 1).padStart(2, "0")}</span>
-                  {card.subtitle && <span className="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">{card.subtitle}</span>}
+            <article key={i} className="snap-start min-w-[82%] sm:min-w-[320px] bg-light-surface border border-light-outline-variant rounded-lg overflow-hidden flex flex-col min-h-[320px]">
+              {card.image && (
+                <div className="h-[160px] w-full overflow-hidden bg-light-surface-container-low shrink-0">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={card.image} alt={card.title} className="w-full h-full object-cover" />
                 </div>
-                <h3 className="font-headline text-headline-md text-deep-green text-balance">{card.title}</h3>
-                <p className="font-body text-body-md text-light-on-surface-variant text-pretty whitespace-pre-line">{card.body}</p>
-              </div>
-              {card.linkLabel && card.linkHref && (
-                <a href={card.linkHref} className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary mt-4">
-                  <span>{card.linkLabel}</span>
-                  <span className="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
-                </a>
               )}
+              <div className="p-gutter-lg flex flex-col justify-between flex-1">
+                <div className="flex flex-col gap-gutter-sm">
+                  <div className="flex items-center justify-between">
+                    <span className="font-mono text-mono-md text-bright-green">{String(i + 1).padStart(2, "0")}</span>
+                    {card.subtitle && <span className="font-label text-label-md text-light-on-surface-variant uppercase tracking-wider">{card.subtitle}</span>}
+                  </div>
+                  <h3 className="font-headline text-headline-md text-deep-green text-balance">{card.title}</h3>
+                  <p className="font-body text-body-md text-light-on-surface-variant text-pretty whitespace-pre-line">{card.body}</p>
+                </div>
+                {card.linkLabel && card.linkHref && (
+                  <a href={card.linkHref} className="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary mt-4">
+                    <span>{card.linkLabel}</span>
+                    <span className="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                  </a>
+                )}
+              </div>
             </article>
           ))}
         </div>

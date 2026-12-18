@@ -11,10 +11,10 @@ const hero = {
 };
 
 const cards = [
-  { title: "Operations", subtitle: "Growing our reach", body: "New depots, smarter routes, and investments that bring us closer to customers across Ethiopia." },
-  { title: "Binco Cares", subtitle: "Community first", body: "Stories of impact — from clean water access to local jobs and community resilience." },
-  { title: "People & Careers", subtitle: "Our team", body: "The people behind every delivery and the opportunities to grow with Binco." },
-  { title: "Partnerships", subtitle: "Growing together", body: "How we work with brands and retailers to bring great products to more customers." },
+  { title: "Operations", subtitle: "Growing our reach", body: "New depots, smarter routes, and investments that bring us closer to customers across Ethiopia.", image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" },
+  { title: "Binco Cares", subtitle: "Community first", body: "Stories of impact — from clean water access to local jobs and community resilience.", image: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=800&q=80" },
+  { title: "People & Careers", subtitle: "Our team", body: "The people behind every delivery and the opportunities to grow with Binco.", image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80" },
+  { title: "Partnerships", subtitle: "Growing together", body: "How we work with brands and retailers to bring great products to more customers.", image: "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" },
 ];
 
 export default function NewsPage() {
