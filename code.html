@@ -1,0 +1,840 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binco — Beverage Distributor in Ethiopia</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-green': '#00521F',
+        'bright-green': '#008200',
+        'red-accent': '#E30613',
+        'silver': '#C8CCCE',
+        'white': '#FFFFFF',
+        'light-primary': '#00521F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#008200',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#008200',
+        'light-on-secondary': '#FFFFFF',
+        'light-tertiary': '#E30613',
+        'light-on-tertiary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#D7DBDD',
+        'light-surface-container-low': '#F0F4F6',
+        'light-surface-container': '#EBEEF0',
+        'light-surface-container-high': '#E5E9EB',
+        'light-surface-container-highest': '#DFE3E5',
+        'light-on-surface': '#181C1E',
+        'light-on-surface-variant': '#40493F',
+        'light-outline': '#707A6E',
+        'light-outline-variant': '#C8CCCE',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'section-mobile': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-lift': '250ms',
+        'slide-transition': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'slide-transition': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+        'slide-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-center gap-gutter-xl">
+        <!-- Left Navigation -->
+        <nav aria-label="Primary left navigation" class="flex items-center gap-gutter-lg">
+          <!-- About Dropdown -->
+          <div data-component-id="dropdown-menu-standard" data-component-type="dropdown-menu" data-component-variant="standard" class="relative inline-block">
+            <button id="about-menu-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="about-menu-list" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg">About</span>
+              <span class="material-symbols-outlined text-title-lg transition-transform duration-state-change" id="about-menu-chevron" aria-hidden="true">keyboard_arrow_down</span>
+            </button>
+            <ul role="menu" id="about-menu-list" hidden class="absolute left-0 mt-2 w-56 bg-light-surface border border-light-outline-variant rounded-md shadow-lg py-2 z-50">
+              <li role="menuitem">
+                <a href="#we-are-binco" class="block px-4 py-2.5 hover:bg-light-surface-container-low text-light-on-surface hover:text-light-primary transition-colors">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">Overview</span>
+                </a>
+              </li>
+              <li role="menuitem">
+                <a href="#we-are-binco" class="block px-4 py-2.5 hover:bg-light-surface-container-low text-light-on-surface hover:text-light-primary transition-colors">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">What We Do</span>
+                </a>
+              </li>
+              <li role="menuitem">
+                <a href="#reach" class="block px-4 py-2.5 hover:bg-light-surface-container-low text-light-on-surface hover:text-light-primary transition-colors">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">Distributors</span>
+                </a>
+              </li>
+              <li role="menuitem">
+                <a href="#newsroom" class="block px-4 py-2.5 hover:bg-light-surface-container-low text-light-on-surface hover:text-light-primary transition-colors">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">News</span>
+                </a>
+              </li>
+              <li role="separator" class="my-1 border-t border-light-outline-variant"></li>
+              <li role="menuitem">
+                <a href="#csr" class="block px-4 py-2.5 hover:bg-light-surface-container-low text-light-primary font-semibold transition-colors">
+                  <span data-design-text-token="body-md" class="font-body text-body-md">Binco Cares (CSR)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <a href="#brands" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Brands</span>
+          </a>
+        </nav>
+
+        <!-- Centered BINCO Text Logo -->
+        <div class="flex justify-center px-gutter-md">
+          <a href="#hero" class="inline-flex items-center gap-gutter-xs group" aria-label="Binco Home">
+            <span class="w-2.5 h-2.5 rounded-full bg-red-accent inline-block" aria-hidden="true"></span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-tight text-deep-green group-hover:text-bright-green transition-colors">BINCO</span>
+          </a>
+        </div>
+
+        <!-- Right Navigation -->
+        <nav aria-label="Primary right navigation" class="flex items-center gap-gutter-lg">
+          <a href="#we-are-binco" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Careers</span>
+          </a>
+          <a href="#footer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary hover:bg-light-secondary px-gutter-lg py-2.5 rounded-full transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Contact Us</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 1. Hero Carousel (01-04) -->
+      <section id="hero" class="relative bg-light-surface border-b border-light-outline-variant overflow-hidden">
+        <div class="max-w-7xl mx-auto px-gutter-xl py-16 lg:py-20">
+          <!-- Slide Number Tabs (01 - 04) -->
+          <div class="flex items-center justify-between mb-10">
+            <div class="flex items-center gap-gutter-md" role="tablist" aria-label="Hero slides">
+              <button type="button" role="tab" aria-selected="true" data-slide-index="0" class="hero-tab inline-flex items-center gap-gutter-xs pb-2 border-b-2 border-red-accent text-deep-green transition-colors">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">01</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-slide-index="1" class="hero-tab inline-flex items-center gap-gutter-xs pb-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-deep-green transition-colors">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">02</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-slide-index="2" class="hero-tab inline-flex items-center gap-gutter-xs pb-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-deep-green transition-colors">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">03</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-slide-index="3" class="hero-tab inline-flex items-center gap-gutter-xs pb-2 border-b-2 border-transparent text-light-on-surface-variant hover:text-deep-green transition-colors">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">04</span>
+              </button>
+            </div>
+
+            <!-- Prev / Next Arrows -->
+            <div class="flex items-center gap-gutter-sm">
+              <button id="hero-prev" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Previous slide" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+              </button>
+              <button id="hero-next" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Next slide" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Slides Container -->
+          <div id="hero-slides" class="relative">
+            <!-- Slide 01 -->
+            <div class="hero-slide grid grid-cols-12 gap-gutter-xl items-center" data-slide="0">
+              <div class="col-span-6 flex flex-col items-start gap-gutter-lg">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-red-accent tabular-nums">01 / PORTFOLIO</span>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl text-deep-green text-balance">Brands You Love</h1>
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">A portfolio of beers, soft drinks and water for every occasion.</p>
+                <a href="#brands" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-secondary px-gutter-lg py-3.5 rounded-full transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">View our brands</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+              <div class="col-span-6">
+                <div class="rounded-lg overflow-hidden bg-light-surface-container-low border border-light-outline-variant aspect-[4/3]">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmMwzNvwtNwyaiL_Bblhr1RzJhU5TRHYl0hLIxO1dQii15PQiU2RM-bjRuiorKHMUzB-Ff6AX8kwdwzI61j7njwz0V_gWkimVrY8gkryHi01RImE7rSO2MV8Z4UsygFsMusDYrYwRwnpJPyl7ol0OkHiI-zlDUTNo5WpUFsnShSddAlmSVIcsHKz0CjPSLQbclF732Hn8lbIDTRsdPx5BOjxs3rlHKZWymYMSRMSZuYlOS3ss" alt="Chilled beers, soft drinks, and spring water distributed by Binco" class="hero-parallax-img w-full h-full object-cover transition-transform duration-state-change ease-out will-change-transform">
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 02 -->
+            <div class="hero-slide grid grid-cols-12 gap-gutter-xl items-center" data-slide="1" hidden>
+              <div class="col-span-6 flex flex-col items-start gap-gutter-lg">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-red-accent tabular-nums">02 / OUR TEAM</span>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl text-deep-green text-balance">People Who Care</h1>
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">Over 850 people serving our customers every day.</p>
+                <a href="#we-are-binco" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-secondary px-gutter-lg py-3.5 rounded-full transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Read our story</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+              <div class="col-span-6">
+                <div class="rounded-lg overflow-hidden bg-light-surface-container-low border border-light-outline-variant aspect-[4/3]">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o" alt="Binco distribution team members smiling in warehouse" class="hero-parallax-img w-full h-full object-cover transition-transform duration-state-change ease-out will-change-transform">
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 03 -->
+            <div class="hero-slide grid grid-cols-12 gap-gutter-xl items-center" data-slide="2" hidden>
+              <div class="col-span-6 flex flex-col items-start gap-gutter-lg">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-red-accent tabular-nums">03 / NETWORK</span>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl text-deep-green text-balance">Extensive Reach</h1>
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">From Addis Ababa to every major region.</p>
+                <a href="#reach" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-secondary px-gutter-lg py-3.5 rounded-full transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">See where we are available</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+              <div class="col-span-6">
+                <div class="rounded-lg overflow-hidden bg-light-surface-container-low border border-light-outline-variant aspect-[4/3]">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKgIeCsoiTLy5ag0P1Kson4bkYzQPxqjSuicF7pHOshNKwE9Nxfqr8wyJuxH0l1onWx1riW7ER0Iv2oY3B0zIEfJ0Yh-qFwlroO5fIwP4kd45bI59E_3sZNeG2S5PoRFftJgaid1WNYV0-uyjRXHxFx-ds7RoGXPU-Ag7pnnxPTGcmwZqfWwLxi_4VUUFeou-p5XibYAJ6sapm-2n5XpLngU735vTSWHjzmc_gJkoa4qnE" alt="Binco delivery truck on Ethiopian highland highway" class="hero-parallax-img w-full h-full object-cover transition-transform duration-state-change ease-out will-change-transform">
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 04 -->
+            <div class="hero-slide grid grid-cols-12 gap-gutter-xl items-center" data-slide="3" hidden>
+              <div class="col-span-6 flex flex-col items-start gap-gutter-lg">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-red-accent tabular-nums">04 / NEWSROOM</span>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl text-deep-green text-balance">Read the Latest</h1>
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">New depot opens in Hawassa.</p>
+                <a href="#newsroom" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary hover:bg-light-secondary px-gutter-lg py-3.5 rounded-full transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Visit the newsroom</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+              <div class="col-span-6">
+                <div class="rounded-lg overflow-hidden bg-light-surface-container-low border border-light-outline-variant aspect-[4/3]">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZSDDR_wj4J5_uO5IWHaDHx-IDTKOj4dH0zQLMohky2tnsuB8P1_oRgT98mVONDhbDKLFEAkj3ep8jEXDUQgsFhxDH8q9UhX1kWA-tMUjl7BPs-h-z1fOY7kjrGnotriA_fFKqmMdaMq8tyH3AtF7mdBoZqy7SxrTawJ9bVvtMr5SwATvq8DqOz5kb5SLsc0_Exk-8P1xCfB6BR04uLIYG-kxkNXiLLa-A-psATVHxMQ4" alt="New Binco beverage distribution depot in Hawassa" class="hero-parallax-img w-full h-full object-cover transition-transform duration-state-change ease-out will-change-transform">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. We are Binco -->
+      <section id="we-are-binco" class="bg-deep-green text-light-on-primary py-section">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="grid grid-cols-12 gap-gutter-xl items-center mb-16">
+            <div class="col-span-6">
+              <div class="rounded-lg overflow-hidden border border-bright-green aspect-[16/9]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDg0tLnApmduNIYnPRSeAhz-OrJkrk05iQZ9bEly6vWvFQoYszg7v713MnOWQ4aB8y0gdJgf7NiS_5Hy_Wkxr7_zkGPYP-v3TQkO9rzZyiuznochHrXVNZcBzZE2DKcuB0gl8DKT0R9s5Bh92f39kU1gWEgkGvGOIDmPvrjjk4dBOW3CwRggcFHJuND0aY4RnjGm_Yy9NBMAXVmX5gvv2_8qYs6_wRIdqzOMfDuXBZK8-dojR86" alt="Inside Binco Ethiopian beverage distribution warehouse" class="w-full h-full object-cover">
+              </div>
+            </div>
+            <div class="col-span-6 flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-silver uppercase tracking-wider">Family-owned since 2005</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-white text-balance">We are Binco</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-silver text-pretty max-w-prose">
+                Binco is a family-owned beverage distributor. For over 20 years we have delivered trusted drinks to businesses across Ethiopia.
+              </p>
+            </div>
+          </div>
+
+          <!-- Stats Row -->
+          <div class="grid grid-cols-4 gap-gutter-lg pt-12 border-t border-bright-green">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-white tabular-nums">850+</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-silver">employees</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-white tabular-nums">12M</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-silver">annual case volume</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-white tabular-nums">14</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-silver">facilities</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="display-lg" class="font-display text-display-lg text-white tabular-nums">9,500</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-silver">customer accounts</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CSR (Under About) -->
+      <section id="csr" class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="grid grid-cols-12 gap-gutter-xl items-center">
+            <div class="col-span-6 flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-deep-green uppercase tracking-wider">Corporate Social Responsibility</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-deep-green text-balance">Binco Cares</h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+                Our responsibility extends beyond every delivery route. Through Binco Cares, we invest in clean water access, solar-powered cold storage, and community resilience across Ethiopia.
+              </p>
+
+              <div class="grid grid-cols-3 gap-gutter-md pt-4">
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-green tabular-nums">18</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Clean water wells</span>
+                </div>
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-green tabular-nums">40%</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Solar depot power</span>
+                </div>
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-green tabular-nums">92%</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Crate recycling rate</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-span-6">
+              <div class="rounded-lg overflow-hidden border border-light-outline-variant aspect-[16/9]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwasvEUNZTxgjCzTyKpIjuTSqpNio13L5QTNnOtSSRUxplwypkdEMY8HT-1ZsYRtzfjYkGojr3OZK-UXaGwmu5wjjUNDyBpWTFyMPCwdJr4xYBvJOnOCtMuBk-4GmjQxbzNcebiln0KBrQyFE4E2lWltza7TAT53K6DYghTl7ZkapaDJ_31_9JkXrR_svTENwb8lUyZaZyR4If-1s7n_3c-d9bFbso_Xm7ouf98LQ4SYJAyXUtPQ" alt="Solar-powered community clean water station supported by Binco Cares in Ethiopia" class="w-full h-full object-cover">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Brand Carousel -->
+      <section id="brands" class="bg-light-surface py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="flex items-end justify-between mb-12">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-red-accent uppercase tracking-wider">Our Portfolio</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-deep-green text-balance">Only the best brands</h2>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <button id="brands-prev" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Scroll brands left" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_left</span>
+              </button>
+              <button id="brands-next" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Scroll brands right" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-primary hover:text-light-on-primary hover:border-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Horizontal Carousel Track (Desktop cards enlarge and lift on hover) -->
+          <div id="brands-track" class="grid grid-flow-col auto-cols-[260px] gap-gutter-lg overflow-x-auto no-scrollbar py-6 px-2">
+            <a href="#brands" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col items-center text-center gap-gutter-md transition-transform duration-card-lift ease-card-lift md:hover:-translate-y-2 md:hover:scale-105 md:hover:bg-light-surface md:hover:shadow-xl">
+              <div class="w-full aspect-[3/4] rounded bg-light-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGiQFD9-A4Lq86fAzS2oNr_bYK3Of2HaC40bJwY5v79BYM7IMomf76YCb7Vvl-ZKhjXrO-MTlU_TLHWug5jNNpS_be5eyEira8vU3l7fO7f1cOopHYL950XJfvrPitHaAOIHjMi65MTrhNt0yIFcboHtztbbp2PBvMcN9BWl1f1L-8pSgXGozHHToHX7sFxKeEIhNSbOBuEaHfb5f5wHmEQDCfJwXD91J7oKrEjcb_cv68Bm0DKAnOFp3Ylg" alt="Highland Gold Lager bottle" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Lager</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Highland Gold Lager</h3>
+              </div>
+            </a>
+
+            <a href="#brands" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col items-center text-center gap-gutter-md transition-transform duration-card-lift ease-card-lift md:hover:-translate-y-2 md:hover:scale-105 md:hover:bg-light-surface md:hover:shadow-xl">
+              <div class="w-full aspect-[3/4] rounded bg-light-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuQKn430RVFDNfnL0kkkjC_K5P5U2uOzpOeeltAClmNXhAFO9Nih4aA4Af7wVhMxbxbm77bffD2V9ryefAJOXVqAjCwFEi51ZoMDCfFM880fALMGLon-m5pVgv3Q9-0ZqANfsdr4czc6WjBMyOG3by0ldbhdDMwQ0hXtIfJtJ6Hg9126NO60AEif_7D0laGaPw03thPMzji0uChpTP1hiGrgppCMXR4QdVC1DDcErFpUoIDgOCMoQC" alt="Abay Malt bottle" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Non-Alcoholic Malt</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Abay Malt</h3>
+              </div>
+            </a>
+
+            <a href="#brands" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col items-center text-center gap-gutter-md transition-transform duration-card-lift ease-card-lift md:hover:-translate-y-2 md:hover:scale-105 md:hover:bg-light-surface md:hover:shadow-xl">
+              <div class="w-full aspect-[3/4] rounded bg-light-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-QHLavHJIJZavDByFNy3hfFbcagIKJEZyLS34Mp65nl0gcsL10ntuO_ewhDkbJCqNBrUrTLDlRN587fz1EuFeqUrNsez7zF_bDaCsedk2iI-NMhlYYRmgBqxGZS7c7dZbvfNcta60-r-5Z80Yb_PeciaRysnSIRjKreG2B-8_2G09ssw_9idrvWbNBp-rb-r6nYhuioPOFYq-bi1G7ujXsD9qPbyb8U-QWXLf0zDAz4cIDsWuK9Bi9EvlDEJV5D8" alt="Sheger Sparkling can" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Sparkling Soft Drink</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Sheger Sparkling</h3>
+              </div>
+            </a>
+
+            <a href="#brands" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col items-center text-center gap-gutter-md transition-transform duration-card-lift ease-card-lift md:hover:-translate-y-2 md:hover:scale-105 md:hover:bg-light-surface md:hover:shadow-xl">
+              <div class="w-full aspect-[3/4] rounded bg-light-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBESSKqqV8gl4x9-1oIrM6EOxurlzed4iwIEBrD1KbfcHI64x5LagdB41SueL1mmgC-AFZlR-CJXLKiPlvp9MtrPJwuEI9CRlJgRLtALgszLsBNdcpfXH1MCsdTC-B7qyFvCJwIn07jIa_e-6P7QX-_L_yBRInaXLS4z8CcDdnn1oB8KlZc3YGnrh4p1F7bmdw3zdjky0QI87stJVX2Q-P4EWejBzWTwp1nG_jWqC1HVo1WAOk44-nyNZ5M" alt="Entoto Spring Water bottle" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Spring Water</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Entoto Spring Water</h3>
+              </div>
+            </a>
+
+            <a href="#brands" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col items-center text-center gap-gutter-md transition-transform duration-card-lift ease-card-lift md:hover:-translate-y-2 md:hover:scale-105 md:hover:bg-light-surface md:hover:shadow-xl">
+              <div class="w-full aspect-[3/4] rounded bg-light-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtGete8e6Pu8iAFOtf3mtmJVF6nYV2QjAevYV6TzF85F-rtPpNm9V73GwRjyWo-J33ZPsGIljjcLD6FKC2zwBFmSfMejOaEaG7gLnOLrtf3Qc1f0Sz1k1jSqS4__kW0umoHPrlICQfD1bJ7o0mSvW72dPOt4FF-jO6QT7G2SyeQTstZhqrwWM6taIgcAzXNkttV2XbLmXwNQXX-d_flwWloPp43-duOuXj-1Tfp1PMaDATexYACtjYMyAdVbQq_YUV" alt="Rift Valley Juice bottle" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Fruit Juice</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Rift Valley Juice</h3>
+              </div>
+            </a>
+
+            <a href="#brands" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col items-center text-center gap-gutter-md transition-transform duration-card-lift ease-card-lift md:hover:-translate-y-2 md:hover:scale-105 md:hover:bg-light-surface md:hover:shadow-xl">
+              <div class="w-full aspect-[3/4] rounded bg-light-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2egmO17yUIOv3aXUDLXIZrrL4gQG2P4xYqFhJOOwVktELOW3UG34TuV4qovWSRRFYLIWvWo1BVSoTFYxjjzvXye_SpPanZVwdxv8gqBE05PbNw6P-gc9gTKmCJh31VOi4V3tz15V1NYR3u54ybIradegydWo-gH5vCIOp944lchs6SS7x96_iP29cCumOGG32oTgX65qzf8uvxRZHVTeYzeQgK_i0XBeAmOUjIC9Q45f6-GmcoJoKw_I" alt="Nile Energy can" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Energy</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Nile Energy</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Extensive reach / Regional expertise -->
+      <section id="reach" class="bg-light-surface-container-low py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="grid grid-cols-12 gap-gutter-xl items-center">
+            <div class="col-span-5 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-deep-green uppercase tracking-wider">National Footprint</span>
+                <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-deep-green text-balance">Extensive reach / Regional expertise</h2>
+                <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+                  Our depots combine local knowledge with national scale.
+                </p>
+              </div>
+
+              <!-- 6 Key Cities Grid -->
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-red-accent shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Addis Ababa</p>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Central HQ</p>
+                  </div>
+                </div>
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-bright-green shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Adama</p>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Oromia Hub</p>
+                  </div>
+                </div>
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-bright-green shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Hawassa</p>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">New Depot</p>
+                  </div>
+                </div>
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-bright-green shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Bahir Dar</p>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Amhara Hub</p>
+                  </div>
+                </div>
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-bright-green shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Mekelle</p>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Northern Hub</p>
+                  </div>
+                </div>
+                <div class="bg-light-surface border border-light-outline-variant rounded-md p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="w-2.5 h-2.5 rounded-full bg-bright-green shrink-0" aria-hidden="true"></span>
+                  <div>
+                    <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Dire Dawa</p>
+                    <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Eastern Hub</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ethiopia Map -->
+            <div class="col-span-7">
+              <div class="bg-light-surface border border-light-outline-variant rounded-lg p-gutter-xl">
+                <svg viewBox="0 0 640 500" class="w-full h-auto" role="img" aria-label="Map of Ethiopia showing Binco depots in Addis Ababa, Adama, Hawassa, Bahir Dar, Mekelle, and Dire Dawa">
+                  <!-- Stylized Ethiopia Silhouette -->
+                  <path d="M210,45 L285,38 L335,62 L390,118 L438,162 L495,180 L558,215 L605,245 L562,285 L515,325 L475,385 L410,418 L345,422 L275,445 L215,435 L165,410 L118,375 L78,332 L62,272 L95,220 L115,155 L145,105 L182,65 Z" fill="#F0F4F6" stroke="#00521F" stroke-width="3" stroke-linejoin="round"></path>
+                  <!-- Route Lines from Addis Ababa -->
+                  <g stroke="#008200" stroke-width="2" stroke-dasharray="5 5" opacity="0.7">
+                    <line x1="255" y1="245" x2="295" y2="270"></line>
+                    <line x1="255" y1="245" x2="262" y2="338"></line>
+                    <line x1="255" y1="245" x2="185" y2="155"></line>
+                    <line x1="255" y1="245" x2="282" y2="88"></line>
+                    <line x1="255" y1="245" x2="412" y2="225"></line>
+                  </g>
+
+                  <!-- Mekelle -->
+                  <g>
+                    <circle cx="282" cy="88" r="7" fill="#008200" stroke="#FFFFFF" stroke-width="2"></circle>
+                    <text x="296" y="93" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600" fill="#181C1E">Mekelle</text>
+                  </g>
+
+                  <!-- Bahir Dar -->
+                  <g>
+                    <circle cx="185" cy="155" r="7" fill="#008200" stroke="#FFFFFF" stroke-width="2"></circle>
+                    <text x="108" y="160" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600" fill="#181C1E">Bahir Dar</text>
+                  </g>
+
+                  <!-- Dire Dawa -->
+                  <g>
+                    <circle cx="412" cy="225" r="7" fill="#008200" stroke="#FFFFFF" stroke-width="2"></circle>
+                    <text x="426" y="230" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600" fill="#181C1E">Dire Dawa</text>
+                  </g>
+
+                  <!-- Addis Ababa (HQ) -->
+                  <g>
+                    <circle cx="255" cy="245" r="10" fill="#E30613" stroke="#FFFFFF" stroke-width="3"></circle>
+                    <text x="145" y="242" font-family="Red Hat Text, sans-serif" font-size="15" font-weight="700" fill="#00521F">Addis Ababa</text>
+                  </g>
+
+                  <!-- Adama -->
+                  <g>
+                    <circle cx="295" cy="270" r="7" fill="#008200" stroke="#FFFFFF" stroke-width="2"></circle>
+                    <text x="309" y="275" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600" fill="#181C1E">Adama</text>
+                  </g>
+
+                  <!-- Hawassa -->
+                  <g>
+                    <circle cx="262" cy="338" r="7" fill="#008200" stroke="#FFFFFF" stroke-width="2"></circle>
+                    <text x="276" y="343" font-family="Instrument Sans, sans-serif" font-size="14" font-weight="600" fill="#181C1E">Hawassa</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Newsroom -->
+      <section id="newsroom" class="bg-light-surface py-section">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="flex items-end justify-between mb-12">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-red-accent uppercase tracking-wider">What&#39;s New</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-deep-green text-balance">Newsroom</h2>
+            </div>
+            <a href="#newsroom" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low px-gutter-lg py-3 rounded-full transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Visit the newsroom</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <header class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Operations</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">New depot opens in Hawassa</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Expanding cold-chain capacity and faster daily route coverage for businesses across the Sidama region.</p>
+              </header>
+              <footer>
+                <a href="#newsroom" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                  <span data-design-text-token="label-lg">Read story</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <header class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Binco Cares</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">Binco Cares clean water drive</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Partnering with local municipalities to fund solar-powered community water stations along our southern routes.</p>
+              </header>
+              <footer>
+                <a href="#newsroom" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                  <span data-design-text-token="label-lg">Read story</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <header class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Careers</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">Binco adds 200 delivery jobs</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Growing our driver and warehouse teams across Addis Ababa, Adama, and Dire Dawa to serve new accounts.</p>
+              </header>
+              <footer>
+                <a href="#newsroom" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-light-secondary">
+                  <span data-design-text-token="label-lg">Read story</span>
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Meet Our Team -->
+      <section id="team" class="bg-light-surface-container-low py-section border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="flex items-end justify-between mb-12">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-deep-green uppercase tracking-wider">Leadership</span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg text-deep-green text-balance">Meet our team</h2>
+            </div>
+            <a href="#footer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-light-surface text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low px-gutter-lg py-3 rounded-full transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">View open roles</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+              <div class="w-full aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBeeBqAOWu9pv7pMXAwlECftQjwevwyAa18dXW-5KrwrnYdICKcL0vpI5eTWJFhcjPsZkt98Y2Qb0PECuSk2A3UeKiz91roA_En88c-mL9wrHg_-55ZjL1T5maIxgwUY_71Pe4x5PmGfS3oAP8WihOXu5oph1Eaf-fTnDN8HDPDIoIqgcUlI08Ilo5MgX95rEqet1K4g3UoD0fylAxi0P5jImpOIU47DW9mrw-LSTUWzS4" alt="Abebe Tadesse, Chief Executive Officer" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Chief Executive Officer</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Abebe Tadesse</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Guiding Binco&#39;s family-owned vision and national brewery partnerships for over 20 years.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+              <div class="w-full aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8b54fx-HQ_9YHzunfxCNhIWigtQH9f1zMIY9Na-olqUee7Z6OoNIg9zIgCD50NUJpWZDI2bS0bN7XM53x55kyxgjwD2LAkhF9Rfq-yvbcq5xNGklJk0YpEBeujmCozgODd_cnWLrD0M8E-LqyEow4UqBivPyKV2Vw2KtPio-Wfwlp4rrZ0VWj0RBMZwNu_1S9GkdX8VXOIBnWegoGmSiHSLLGNsYVhmii1epXLVwW3xA" alt="Tigist Mekonnen, Chief Operating Officer" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Chief Operating Officer</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Tigist Mekonnen</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Overseeing 14 regional depots, cold-chain quality, and 9,500+ customer accounts nationwide.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+              <div class="w-full aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDcNRozDTU46W46PAIG0T-JSIW612kWcM6JP4OJYmbR_IKQqJLUbMe_zkq-w3WTH-5vU_HyUHllb28p3_yufsB-tcsMVEAql81ua5qmPu3IN9Tp9fJ7yTmR5RaUoooXhknbF2vO4EkJRDffsifrIcANL4WXYSjXZe_MdgyP5aEpSDXfN3MIuf8awKfeDA7zTGrMSBiX5Q-mXLqKUh4hf9Oft7Pq2Z2rJLaoB3NAwqyJsy8KcRWS3F4" alt="Dawit Girma, Head of Fleet and Logistics" class="w-full h-full object-cover">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-bright-green uppercase">Head of Fleet &amp; Logistics</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Dawit Girma</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Leading daily route operations and our 850+ drivers and warehouse specialists across Ethiopia.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 6. Footer -->
+    <footer id="footer" class="bg-deep-green text-white pt-16 pb-10">
+      <div class="max-w-7xl mx-auto px-gutter-xl">
+        <div class="grid grid-cols-12 gap-gutter-xl pb-12 border-b border-bright-green">
+          <div class="col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-xs">
+              <span class="w-2.5 h-2.5 rounded-full bg-red-accent inline-block" aria-hidden="true"></span>
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-white tracking-tight">BINCO</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-silver max-w-sm">
+              Family-owned beverage distribution delivering trusted brands across Ethiopia for over 20 years.
+            </p>
+            <div class="flex items-center gap-gutter-md pt-2">
+              <a href="#footer" aria-label="Binco on LinkedIn" class="w-10 h-10 rounded-full border border-bright-green flex items-center justify-center text-white hover:bg-bright-green transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+              </a>
+              <a href="#footer" aria-label="Binco on Facebook" class="w-10 h-10 rounded-full border border-bright-green flex items-center justify-center text-white hover:bg-bright-green transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"></path></svg>
+              </a>
+              <a href="#footer" aria-label="Binco on Instagram" class="w-10 h-10 rounded-full border border-bright-green flex items-center justify-center text-white hover:bg-bright-green transition-colors">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-span-3 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-white uppercase tracking-wider mb-1">Company</h3>
+            <a href="#we-are-binco" data-design-text-token="body-md" class="font-body text-body-md text-silver hover:text-white">Overview</a>
+            <a href="#we-are-binco" data-design-text-token="body-md" class="font-body text-body-md text-silver hover:text-white">What We Do</a>
+            <a href="#reach" data-design-text-token="body-md" class="font-body text-body-md text-silver hover:text-white">Distributors</a>
+            <a href="#brands" data-design-text-token="body-md" class="font-body text-body-md text-silver hover:text-white">Brands</a>
+            <a href="#newsroom" data-design-text-token="body-md" class="font-body text-body-md text-silver hover:text-white">Binco Cares</a>
+          </div>
+
+          <div class="col-span-4 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-white uppercase tracking-wider mb-1">Contact Us</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-silver">Bole Road, Addis Ababa</p>
+            <a href="tel:+251110000000" data-design-text-token="body-md" class="font-body text-body-md text-silver hover:text-white tabular-nums">+251 11 000 0000</a>
+            <a href="mailto:info@binco.example" data-design-text-token="body-md" class="font-body text-body-md text-silver hover:text-white">info@binco.example</a>
+          </div>
+        </div>
+
+        <div class="pt-8 flex items-center justify-between">
+          <p data-design-text-token="label-md" class="font-label text-label-md text-silver">© 2026 Binco Beverage Distribution. All rights reserved.</p>
+          <div class="flex items-center gap-gutter-lg">
+            <a href="#footer" data-design-text-token="label-md" class="font-label text-label-md text-silver hover:text-white">Privacy Policy</a>
+            <a href="#footer" data-design-text-token="label-md" class="font-label text-label-md text-silver hover:text-white">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      // About Dropdown Toggle
+      const aboutBtn = document.getElementById('about-menu-btn');
+      const aboutList = document.getElementById('about-menu-list');
+      const aboutChevron = document.getElementById('about-menu-chevron');
+
+      if (aboutBtn && aboutList) {
+        aboutBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          const isHidden = aboutList.hasAttribute('hidden');
+          if (isHidden) {
+            aboutList.removeAttribute('hidden');
+            aboutBtn.setAttribute('aria-expanded', 'true');
+            if (aboutChevron) aboutChevron.style.transform = 'rotate(180deg)';
+          } else {
+            aboutList.setAttribute('hidden', '');
+            aboutBtn.setAttribute('aria-expanded', 'false');
+            if (aboutChevron) aboutChevron.style.transform = 'rotate(0deg)';
+          }
+        });
+
+        document.addEventListener('click', function (e) {
+          if (!aboutBtn.contains(e.target) && !aboutList.contains(e.target)) {
+            aboutList.setAttribute('hidden', '');
+            aboutBtn.setAttribute('aria-expanded', 'false');
+            if (aboutChevron) aboutChevron.style.transform = 'rotate(0deg)';
+          }
+        });
+      }
+
+      // Hero Carousel 01-04
+      const slides = Array.from(document.querySelectorAll('.hero-slide'));
+      const tabs = Array.from(document.querySelectorAll('.hero-tab'));
+      const prevBtn = document.getElementById('hero-prev');
+      const nextBtn = document.getElementById('hero-next');
+      let currentSlide = 0;
+
+      function showSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          if (i === currentSlide) {
+            slide.removeAttribute('hidden');
+          } else {
+            slide.setAttribute('hidden', '');
+          }
+        });
+        tabs.forEach((tab, i) => {
+          if (i === currentSlide) {
+            tab.setAttribute('aria-selected', 'true');
+            tab.classList.add('border-red-accent', 'text-deep-green');
+            tab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+          } else {
+            tab.setAttribute('aria-selected', 'false');
+            tab.classList.remove('border-red-accent', 'text-deep-green');
+            tab.classList.add('border-transparent', 'text-light-on-surface-variant');
+          }
+        });
+      }
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const idx = parseInt(tab.getAttribute('data-slide-index') || '0', 10);
+          showSlide(idx);
+        });
+      });
+
+      if (prevBtn) prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
+
+      // Gentle horizontal mouse parallax on hero image
+      const heroSection = document.getElementById('hero');
+      const parallaxImgs = document.querySelectorAll('.hero-parallax-img');
+      if (heroSection && parallaxImgs.length) {
+        heroSection.addEventListener('mousemove', function (e) {
+          const rect = heroSection.getBoundingClientRect();
+          const normX = ((e.clientX - rect.left) / rect.width - 0.5) * 2; // -1 to 1
+          const shiftX = normX * 14; // gentle left/right shift
+          parallaxImgs.forEach((img) => {
+            img.style.transform = `translateX(${shiftX.toFixed(1)}px) scale(1.03)`;
+          });
+        });
+        heroSection.addEventListener('mouseleave', function () {
+          parallaxImgs.forEach((img) => {
+            img.style.transform = 'translateX(0px) scale(1)';
+          });
+        });
+      }
+
+      // Brand Carousel Scroll
+      const brandsTrack = document.getElementById('brands-track');
+      const brandsPrev = document.getElementById('brands-prev');
+      const brandsNext = document.getElementById('brands-next');
+      if (brandsTrack && brandsPrev && brandsNext) {
+        brandsPrev.addEventListener('click', () => {
+          brandsTrack.scrollBy({ left: -284, behavior: 'smooth' });
+        });
+        brandsNext.addEventListener('click', () => {
+          brandsTrack.scrollBy({ left: 284, behavior: 'smooth' });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

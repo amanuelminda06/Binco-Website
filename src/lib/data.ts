@@ -1,0 +1,317 @@
+export const site = {
+  name: "Binco",
+  tagline: "Family-owned beverage distribution delivering trusted brands across Ethiopia for over 20 years.",
+  address: "Bole Road, Addis Ababa",
+  phone: "+251 11 000 0000",
+  phoneHref: "tel:+251110000000",
+  email: "info@binco.example",
+  socials: {
+    linkedin: "https://www.linkedin.com/company/binco",
+    facebook: "https://www.facebook.com/binco",
+    instagram: "https://www.instagram.com/binco",
+  },
+  copyright: "© 2026 Binco Beverage Distribution. All rights reserved.",
+};
+
+export const heroSlides = [
+  {
+    number: "01",
+    title: "Brands You Love",
+    description: "Delivering Ethiopia's most trusted beverage brands to every corner of the nation.",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrCmMwzNvwtNwyaiL_Bblhr1RzJhU5TRHYl0hLIxO1dQii15PQiU2RM-bjRuiorKHMUzB-Ff6AX8kwdwzI61j7njwz0V_gWkimVrY8gkryHi01RImE7rSO2MV8Z4UsygFsMusDYrYwRwnpJPyl7ol0OkHiI-zlDUTNo5WpUFsnShSddAlmSVIcsHKz0CjPSLQbclF732Hn8lbIDTRsdPx5BOjxs3rlHKZWymYMSRMSZuYlOS3ss",
+    ctaLabel: "Explore our brands",
+    ctaHref: "/brands",
+  },
+  {
+    number: "02",
+    title: "People Who Care",
+    description: "A family-owned team of 850+ professionals committed to reliable service every day.",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+    ctaLabel: "Meet our team",
+    ctaHref: "/about/overview#team",
+  },
+  {
+    number: "03",
+    title: "Extensive Reach",
+    description: "14 depots and a fleet built for Ethiopia — reaching 9,500+ customers nationwide.",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrDKgIeCsoiTLy5ag0P1Kson4bkYzQPxqjSuicF7pHOshNKwE9Nxfqr8wyJuxH0l1onWx1riW7ER0Iv2oY3B0zIEfJ0Yh-qFwlroO5fIwP4kd45bI59E_3sZNeG2S5PoRFftJgaid1WNYV0-uyjRXHxFx-ds7RoGXPU-Ag7pnnxPTGcmwZqfWwLxi_4VUUFeou-p5XibYAJ6sapm-2n5XpLngU735vTSWHjzmc_gJkoa4qnE",
+    ctaLabel: "See our network",
+    ctaHref: "/about/distributors",
+  },
+  {
+    number: "04",
+    title: "Read the Latest",
+    description: "News, milestones, and stories from across the Binco family and the communities we serve.",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrAZSDDR_wj4J5_uO5IWHaDHx-IDTKOj4dH0zQLMohky2tnsuB8P1_oRgT98mVONDhbDKLFEAkj3ep8jEXDUQgsFhxDH8q9UhX1kWA-tMUjl7BPs-h-z1fOY7kjrGnotriA_fFKqmMdaMq8tyH3AtF7mdBoZqy7SxrTawJ9bVvtMr5SwATvq8DqOz5kb5SLsc0_Exk-8P1xCfB6BR04uLIYG-kxkNXiLLa-A-psATVHxMQ4",
+    ctaLabel: "Visit the newsroom",
+    ctaHref: "/news",
+  },
+];
+
+export const stats = [
+  { value: "20+", label: "Years of experience" },
+  { value: "9,500+", label: "Happy customers" },
+  { value: "850+", label: "Dedicated employees" },
+  { value: "14", label: "Regional depots" },
+];
+
+// Brand products (images from Beer brands folder). Plain text names, no official logos.
+export const brands = [
+  {
+    name: "Heineken",
+    category: "Premium Lager",
+    image: "/images/brands/heineken.webp",
+    description: "A crisp, world-renowned premium lager served ice-cold.",
+    price: 120,
+    unit: "bottle",
+  },
+  {
+    name: "Walia",
+    category: "Lager",
+    image: "/images/brands/walia.webp",
+    description: "A smooth Ethiopian lager with a refreshing, easy-drinking taste.",
+    price: 85,
+    unit: "bottle",
+  },
+  {
+    name: "Harar",
+    category: "Lager",
+    image: "/images/brands/harar.webp",
+    description: "A classic Ethiopian beer with rich heritage and bold character.",
+    price: 85,
+    unit: "bottle",
+  },
+  {
+    name: "Bedele",
+    category: "Lager",
+    image: "/images/brands/bedele.webp",
+    description: "A beloved Ethiopian lager with a smooth, distinctive taste.",
+    price: 85,
+    unit: "bottle",
+  },
+  {
+    name: "Desperados",
+    category: "Flavoured Beer",
+    image: "/images/brands/desperados.jpg",
+    description: "A bold tequila-flavoured beer with a lively, distinctive kick.",
+    price: 140,
+    unit: "bottle",
+  },
+];
+
+export const locations = [
+  { name: "Addis Ababa", label: "Central HQ", isHq: true, x: 255, y: 245 },
+  { name: "Adama", label: "Oromia Hub", isHq: false, x: 295, y: 270 },
+  { name: "Hawassa", label: "New Depot", isHq: false, x: 262, y: 338 },
+  { name: "Bahir Dar", label: "Amhara Hub", isHq: false, x: 185, y: 155 },
+  { name: "Mekelle", label: "Northern Hub", isHq: false, x: 282, y: 88 },
+  { name: "Dire Dawa", label: "Eastern Hub", isHq: false, x: 412, y: 225 },
+];
+
+export const newsPosts = [
+  {
+    slug: "new-depot-opens-in-hawassa",
+    title: "New depot opens in Hawassa",
+    excerpt: "Expanding cold-chain capacity and faster daily route coverage for businesses across the Sidama region.",
+    content: [
+      "Binco is proud to announce the opening of our newest regional depot in Hawassa, strengthening our presence in the Sidama region.",
+      "The new facility expands our cold-chain capacity and enables faster daily route coverage for retailers, hotels, and restaurants across southern Ethiopia. With modern storage, a dedicated fleet, and a local team trained to Binco's service standards, the Hawassa depot brings us closer to the customers we serve.",
+      "This investment reflects our commitment to reliable distribution nationwide — ensuring every bottle arrives cold, on time, and in perfect condition.",
+    ],
+    category: "Operations",
+    date: "Mar 10, 2026",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrAZSDDR_wj4J5_uO5IWHaDHx-IDTKOj4dH0zQLMohky2tnsuB8P1_oRgT98mVONDhbDKLFEAkj3ep8jEXDUQgsFhxDH8q9UhX1kWA-tMUjl7BPs-h-z1fOY7kjrGnotriA_fFKqmMdaMq8tyH3AtF7mdBoZqy7SxrTawJ9bVvtMr5SwATvq8DqOz5kb5SLsc0_Exk-8P1xCfB6BR04uLIYG-kxkNXiLLa-A-psATVHxMQ4",
+  },
+  {
+    slug: "binco-cares-clean-water-drive",
+    title: "Binco Cares clean water drive",
+    excerpt: "Partnering with local municipalities to fund solar-powered community water stations along our southern routes.",
+    content: [
+      "Through Binco Cares, we believe our responsibility extends beyond every delivery route.",
+      "This year we partnered with local municipalities in the Sidama and Oromia regions to fund solar-powered community water stations. These stations provide clean, reliable water access to communities along our southern distribution routes.",
+      "The initiative is part of our long-term commitment to investing in the communities that welcome us every day — because when communities thrive, we all thrive.",
+    ],
+    category: "Binco Cares",
+    date: "Feb 22, 2026",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrDwasvEUNZTxgjCzTyKpIjuTSqpNio13L5QTNnOtSSRUxplwypkdEMY8HT-1ZsYRtzfjYkGojr3OZK-UXaGwmu5wjjUNDyBpWTFyMPCwdJr4xYBvJOnOCtMuBk-4GmjQxbzNcebiln0KBrQyFE4E2lWltza7TAT53K6DYghTl7ZkapaDJ_31_9JkXrR_svTENwb8lUyZaZyR4If-1s7n_3c-d9bFbso_Xm7ouf98LQ4SYJAyXUtPQ",
+  },
+  {
+    slug: "binco-adds-200-delivery-jobs",
+    title: "Binco adds 200 delivery jobs",
+    excerpt: "Growing our driver and warehouse teams across Addis Ababa, Adama, and Dire Dawa to serve new accounts.",
+    content: [
+      "As demand grows, so does our team. Binco is hiring 200 new delivery drivers and warehouse specialists across Addis Ababa, Adama, and Dire Dawa.",
+      "These roles are part of our expansion to serve new retail and hospitality accounts while maintaining the on-time, cold-chain service our customers rely on.",
+      "At Binco, we invest in our people with training, fair pay, and a culture built on care. Visit our Careers page to apply.",
+    ],
+    category: "Careers",
+    date: "Jan 15, 2026",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+  },
+];
+
+export const vacancies = [
+  {
+    slug: "delivery-driver-addis-ababa",
+    title: "Delivery Driver",
+    department: "Logistics",
+    location: "Addis Ababa",
+    type: "Full-time",
+    summary: "Join our fleet team delivering beverages safely and on time across Addis Ababa.",
+    description: "We are looking for reliable Delivery Drivers to join our Addis Ababa fleet. You will be responsible for daily route deliveries, vehicle checks, and providing friendly service to our retail and hospitality customers.",
+    requirements: [
+      "Valid driver's license (Grade 3 or above)",
+      "2+ years driving experience",
+      "Knowledge of Addis Ababa routes",
+      "Good communication skills",
+      "Punctual and dependable",
+    ],
+  },
+  {
+    slug: "warehouse-supervisor-adama",
+    title: "Warehouse Supervisor",
+    department: "Operations",
+    location: "Adama",
+    type: "Full-time",
+    summary: "Lead warehouse operations at our Adama depot, ensuring cold-chain quality and stock accuracy.",
+    description: "Binco is hiring a Warehouse Supervisor for our Adama depot. You will oversee receiving, storage, picking, and dispatch while maintaining cold-chain standards and leading a team of warehouse staff.",
+    requirements: [
+      "Diploma or degree in Logistics/Supply Chain or related field",
+      "3+ years warehouse experience",
+      "Experience managing teams",
+      "Strong organization and record-keeping skills",
+      "Familiarity with cold-chain handling is a plus",
+    ],
+  },
+  {
+    slug: "sales-representative-dire-dawa",
+    title: "Sales Representative",
+    department: "Sales",
+    location: "Dire Dawa",
+    type: "Full-time",
+    summary: "Grow Binco's customer base in Dire Dawa by building strong relationships with retailers and outlets.",
+    description: "We are seeking an energetic Sales Representative to manage and grow accounts in Dire Dawa. You will visit customers, take orders, resolve issues, and represent Binco's brands with professionalism.",
+    requirements: [
+      "Degree in Marketing, Business, or related field",
+      "1-3 years sales experience (FMCG preferred)",
+      "Strong negotiation and relationship skills",
+      "Willingness to travel within the region",
+      "Fluent in Amharic; additional local languages a plus",
+    ],
+  },
+];
+
+export const team = [
+  {
+    name: "Abebe Tadesse",
+    role: "Chief Executive Officer",
+    bio: "Guiding Binco's family-owned vision and national brewery partnerships for over 20 years.",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrBeeBqAOWu9pv7pMXAwlECftQjwevwyAa18dXW-5KrwrnYdICKcL0vpI5eTWJFhcjPsZkt98Y2Qb0PECuSk2A3UeKiz91roA_En88c-mL9wrHg_-55ZjL1T5maIxgwUY_71Pe4x5PmGfS3oAP8WihOXu5oph1Eaf-fTnDN8HDPDIoIqgcUlI08Ilo5MgX95rEqet1K4g3UoD0fylAxi0P5jImpOIU47DW9mrw-LSTUWzS4",
+  },
+  {
+    name: "Tigist Mekonnen",
+    role: "Chief Operating Officer",
+    bio: "Overseeing 14 regional depots, cold-chain quality, and 9,500+ customer accounts nationwide.",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrB8b54fx-HQ_9YHzunfxCNhIWigtQH9f1zMIY9Na-olqUee7Z6OoNIg9zIgCD50NUJpWZDI2bS0bN7XM53x55kyxgjwD2LAkhF9Rfq-yvbcq5xNGklJk0YpEBeujmCozgODd_cnWLrD0M8E-LqyEow4UqBivPyKV2Vw2KtPio-Wfwlp4rrZ0VWj0RBMZwNu_1S9GkdX8VXOIBnWegoGmSiHSLLGNsYVhmii1epXLVwW3xA",
+  },
+  {
+    name: "Dawit Girma",
+    role: "Head of Fleet & Logistics",
+    bio: "Leading daily route operations and our 850+ drivers and warehouse specialists across Ethiopia.",
+    image: "https://lh3.googleusercontent.com/aida/ALJJyrDcNRozDTU46W46PAIG0T-JSIW612kWcM6JP4OJYmbR_IKQqJLUbMe_zkq-w3WTH-5vU_HyUHllb28p3_yufsB-tcsMVEAql81ua5qmPu3IN9Tp9fJ7yTmR5RaUoooXhknbF2vO4EkJRDffsifrIcANL4WXYSjXZe_MdgyP5aEpSDXfN3MIuf8awKfeDA7zTGrMSBiX5Q-mXLqKUh4hf9Oft7Pq2Z2rJLaoB3NAwqyJsy8KcRWS3F4",
+  },
+];
+
+export const homeAbout = {
+  eyebrow: "The Route to Refreshment",
+  title: "We are Binco",
+  body: "Family-owned and proudly Ethiopian, Binco connects world-class beverage brands with the communities that love them. For over two decades we've built a distribution network rooted in reliability, care, and local expertise.",
+  ctaLabel: "Learn more about us",
+  ctaHref: "/about/overview",
+};
+
+export const homeCares = {
+  eyebrow: "Beyond the route",
+  title: "Binco Cares",
+  body: "Our responsibility extends beyond every delivery route. Through Binco Cares, we invest in clean water access, solar-powered cold storage, and community resilience across Ethiopia.",
+  ctaLabel: "See our impact",
+  ctaHref: "/about/binco-cares",
+  image: "https://lh3.googleusercontent.com/aida/ALJJyrDwasvEUNZTxgjCzTyKpIjuTSqpNio13L5QTNnOtSSRUxplwypkdEMY8HT-1ZsYRtzfjYkGojr3OZK-UXaGwmu5wjjUNDyBpWTFyMPCwdJr4xYBvJOnOCtMuBk-4GmjQxbzNcebiln0KBrQyFE4E2lWltza7TAT53K6DYghTl7ZkapaDJ_31_9JkXrR_svTENwb8lUyZaZyR4If-1s7n_3c-d9bFbso_Xm7ouf98LQ4SYJAyXUtPQ",
+};
+
+// Inner page "stacked cards" sections
+export type PageCard = { title: string; subtitle?: string; body: string; image?: string; linkLabel?: string; linkHref?: string };
+export type PageSection = { eyebrow: string; title: string; body: string; image: string; cards: PageCard[] };
+
+export const aboutOverview: PageSection = {
+  eyebrow: "Overview",
+  title: "Who we are",
+  body: "Binco is a family-owned beverage distributor built on trust, care, and a deep commitment to the communities we serve across Ethiopia.",
+  image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+  cards: [
+    { title: "Our Story", subtitle: "Family-owned since day one", body: "What began as a small family operation has grown into one of Ethiopia's most trusted beverage distribution networks — without ever losing the personal care that started it all." },
+    { title: "Our Mission", subtitle: "Delivering refreshment, reliably", body: "We connect leading beverage brands with retailers and communities through a cold-chain network built for consistency, speed, and quality." },
+    { title: "Our Values", subtitle: "Care in every delivery", body: "We believe in doing right by our people, our partners, and our communities. Reliability, respect, and responsibility guide every route we run." },
+  ],
+};
+
+export const whatWeDo: PageSection = {
+  eyebrow: "Our Services",
+  title: "What we do",
+  body: "From warehouse to shelf, we handle every step of beverage distribution with care and precision.",
+  image: "https://lh3.googleusercontent.com/aida/ALJJyrCmMwzNvwtNwyaiL_Bblhr1RzJhU5TRHYl0hLIxO1dQii15PQiU2RM-bjRuiorKHMUzB-Ff6AX8kwdwzI61j7njwz0V_gWkimVrY8gkryHi01RImE7rSO2MV8Z4UsygFsMusDYrYwRwnpJPyl7ol0OkHiI-zlDUTNo5WpUFsnShSddAlmSVIcsHKz0CjPSLQbclF732Hn8lbIDTRsdPx5BOjxs3rlHKZWymYMSRMSZuYlOS3ss",
+  cards: [
+    { title: "Cold-Chain Distribution", subtitle: "Freshness guaranteed", body: "Our temperature-controlled fleet and storage keep every product cold from depot to door, protecting quality across Ethiopia's diverse climates." },
+    { title: "Warehousing & Inventory", subtitle: "Organized for speed", body: "Regional depots positioned near key markets let us stock smarter, pick faster, and deliver on time — every day." },
+    { title: "Retail & On-Premise Delivery", subtitle: "Right where you need us", body: "We serve 9,500+ customers — from neighborhood shops to hotels and restaurants — with dependable routes and friendly service." },
+    { title: "Partner Support", subtitle: "Growing together", body: "We work hand-in-hand with brand partners on visibility, merchandising, and market reach to grow share sustainably." },
+  ],
+};
+
+export const distributorsPage: PageSection = {
+  eyebrow: "Distributors & Reach",
+  title: "Our network",
+  body: "A national footprint built on local knowledge. Our depots bring trusted brands closer to customers across Ethiopia.",
+  image: "https://lh3.googleusercontent.com/aida/ALJJyrDKgIeCsoiTLy5ag0P1Kson4bkYzQPxqjSuicF7pHOshNKwE9Nxfqr8wyJuxH0l1onWx1riW7ER0Iv2oY3B0zIEfJ0Yh-qFwlroO5fIwP4kd45bI59E_3sZNeG2S5PoRFftJgaid1WNYV0-uyjRXHxFx-ds7RoGXPU-Ag7pnnxPTGcmwZqfWwLxi_4VUUFeou-p5XibYAJ6sapm-2n5XpLngU735vTSWHjzmc_gJkoa4qnE",
+  cards: [
+    { title: "Regional Depots", subtitle: "14 depots nationwide", body: "Strategically located depots keep our products close to market, reducing lead times and protecting cold-chain integrity." },
+    { title: "Fleet & Routes", subtitle: "Built for Ethiopia", body: "Our growing fleet runs daily routes across cities and regions, reaching urban centers and emerging markets alike." },
+    { title: "Partner With Us", subtitle: "Become a distributor", body: "We're always looking for committed partners. If you want to distribute leading beverage brands in your area, get in touch.", linkLabel: "Contact us", linkHref: "/contact" },
+  ],
+};
+
+export const bincoCaresPage: PageSection = {
+  eyebrow: "Community Impact",
+  title: "Binco Cares",
+  body: "Our responsibility extends beyond every delivery route. We invest in the communities that welcome us every day.",
+  image: "https://lh3.googleusercontent.com/aida/ALJJyrDwasvEUNZTxgjCzTyKpIjuTSqpNio13L5QTNnOtSSRUxplwypkdEMY8HT-1ZsYRtzfjYkGojr3OZK-UXaGwmu5wjjUNDyBpWTFyMPCwdJr4xYBvJOnOCtMuBk-4GmjQxbzNcebiln0KBrQyFE4E2lWltza7TAT53K6DYghTl7ZkapaDJ_31_9JkXrR_svTENwb8lUyZaZyR4If-1s7n_3c-d9bFbso_Xm7ouf98LQ4SYJAyXUtPQ",
+  cards: [
+    { title: "Clean Water Access", subtitle: "Solar-powered stations", body: "We fund and build solar-powered community water stations along our routes, bringing clean water closer to families." },
+    { title: "Cold Storage for Communities", subtitle: "Reducing waste", body: "We support community cold-storage initiatives that help local businesses preserve goods and reduce spoilage." },
+    { title: "Local Jobs & Training", subtitle: "Opportunity on every route", body: "We invest in people — creating jobs, providing training, and building careers for Ethiopians across our network." },
+  ],
+};
+
+export const careersPage: PageSection = {
+  eyebrow: "Careers",
+  title: "Build your career at Binco",
+  body: "Join a family-owned team that values care, reliability, and growth. We're always looking for people who want to make a difference.",
+  image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+  cards: [
+    { title: "Grow With Us", subtitle: "Learning & development", body: "We invest in training and clear growth paths so every team member can build a lasting career." },
+    { title: "A Team That Cares", subtitle: "Family-owned culture", body: "At Binco, you're not a number. We support each other and celebrate wins together." },
+    { title: "Make an Impact", subtitle: "Work that matters", body: "Every delivery you help make supports businesses and communities across Ethiopia." },
+  ],
+};
+
+export const contactPage: PageSection = {
+  eyebrow: "Contact Us",
+  title: "Get in touch",
+  body: "Have a question, want to partner with us, or need support? Our team is ready to help.",
+  image: "https://lh3.googleusercontent.com/aida/ALJJyrDKgIeCsoiTLy5ag0P1Kson4bkYzQPxqjSuicF7pHOshNKwE9Nxfqr8wyJuxH0l1onWx1riW7ER0Iv2oY3B0zIEfJ0Yh-qFwlroO5fIwP4kd45bI59E_3sZNeG2S5PoRFftJgaid1WNYV0-uyjRXHxFx-ds7RoGXPU-Ag7pnnxPTGcmwZqfWwLxi_4VUUFeou-p5XibYAJ6sapm-2n5XpLngU735vTSWHjzmc_gJkoa4qnE",
+  cards: [
+    { title: "Visit Us", subtitle: "Head Office", body: "Bole Road, Addis Ababa, Ethiopia. Come by and say hello." },
+    { title: "Call or Email", subtitle: "We're here to help", body: "Phone: +251 11 000 0000\nEmail: info@binco.example" },
+    { title: "Partner With Binco", subtitle: "Distribution & supply", body: "Interested in carrying our brands or partnering on distribution? Send us a message and we'll get back to you." },
+  ],
+};
