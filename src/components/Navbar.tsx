@@ -34,7 +34,8 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-gutter-xl h-20 flex items-center justify-between">
         {/* Mobile: logo left */}
         <Link href="/" className="flex items-center gap-2 md:hidden" aria-label="Binco home">
-          <span className="w-2.5 h-2.5 rounded-full bg-red-accent inline-block" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/binco-logo-pattern.svg" alt="" className="w-8 h-7 object-contain" aria-hidden="true" />
           <span className="font-headline text-headline-md text-deep-green tracking-tight">BINCO</span>
         </Link>
 
@@ -69,7 +70,8 @@ export default function Navbar() {
 
         {/* Center logo */}
         <Link href="/" className="hidden md:flex items-center gap-2 shrink-0" aria-label="Binco home">
-          <span className="w-2.5 h-2.5 rounded-full bg-red-accent inline-block" />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/binco-logo-pattern.svg" alt="" className="w-10 h-8 object-contain" aria-hidden="true" />
           <span className="font-headline text-[28px] leading-none text-deep-green tracking-tight font-bold">BINCO</span>
         </Link>
 

@@ -6,6 +6,9 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Binco — Beverage Distributor in Ethiopia",
   description: "Family-owned beverage distribution delivering trusted brands across Ethiopia for over 20 years.",
+  icons: {
+    icon: "/binco-logo-pattern.svg",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

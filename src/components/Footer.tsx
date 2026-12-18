@@ -7,8 +7,9 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-gutter-xl">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-gutter-xl pb-12 border-b border-bright-green/40">
           <div className="md:col-span-5 flex flex-col gap-gutter-md">
-            <div className="flex items-center gap-gutter-xs">
-              <span className="w-2.5 h-2.5 rounded-full bg-red-accent inline-block" aria-hidden="true" />
+            <div className="flex items-center gap-2">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/binco-logo-pattern.svg" alt="" className="w-10 h-8 object-contain brightness-110" aria-hidden="true" />
               <span className="font-headline text-headline-md text-white tracking-tight">BINCO</span>
             </div>
             <p className="font-body text-body-md text-silver max-w-sm">{site.tagline}</p>
