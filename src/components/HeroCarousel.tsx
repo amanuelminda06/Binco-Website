@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { heroSlides } from "@/lib/data";
 
 export default function HeroCarousel() {
@@ -9,7 +9,24 @@ export default function HeroCarousel() {
   const sectionRef = useRef<HTMLElement>(null);
   const imgRef = useRef<HTMLImageElement>(null);
 
-  const go = (idx: number) => setCurrent((idx + heroSlides.length) % heroSlides.length);
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+
+  const startTimer = () => {
+    if (timerRef.current) clearInterval(timerRef.current);
+    timerRef.current = setInterval(() => {
+      setCurrent((c) => (c + 1) % heroSlides.length);
+    }, 5000);
+  };
+
+  const go = (idx: number) => {
+    setCurrent((idx + heroSlides.length) % heroSlides.length);
+    startTimer();
+  };
+
+  useEffect(() => {
+    startTimer();
+    return () => { if (timerRef.current) clearInterval(timerRef.current); };
+  }, []);
 
   const onMove = (e: React.MouseEvent) => {
     if (!sectionRef.current || !imgRef.current) return;
