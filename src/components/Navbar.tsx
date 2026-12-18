@@ -32,11 +32,13 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 bg-light-surface/95 backdrop-blur border-b border-light-outline-variant">
       <div className="max-w-7xl mx-auto px-4 sm:px-gutter-xl h-20 flex items-center justify-between md:justify-center md:gap-gutter-xl">
-        {/* Mobile: logo left */}
-        <Link href="/" className="flex items-center gap-2 md:hidden" aria-label="Binco home">
+        {/* Mobile spacer to keep logo centered */}
+        <div className="w-11 h-11 md:hidden" aria-hidden="true" />
+
+        {/* Mobile: centered logo */}
+        <Link href="/" className="flex items-center md:hidden" aria-label="Binco home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/binco-logo-pattern.svg" alt="" className="w-8 h-7 object-contain" aria-hidden="true" />
-          <span className="font-headline text-headline-md text-deep-green tracking-tight">BINCO</span>
+          <img src="/binco-logo-pattern.svg" alt="Binco" className="w-14 h-12 object-contain" />
         </Link>
 
         {/* Desktop left nav */}
@@ -69,10 +71,9 @@ export default function Navbar() {
         </nav>
 
         {/* Center logo */}
-        <Link href="/" className="hidden md:flex items-center gap-2 shrink-0" aria-label="Binco home">
+        <Link href="/" className="hidden md:flex items-center shrink-0 px-2" aria-label="Binco home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/binco-logo-pattern.svg" alt="" className="w-10 h-8 object-contain" aria-hidden="true" />
-          <span className="font-headline text-[28px] leading-none text-deep-green tracking-tight font-bold">BINCO</span>
+          <img src="/binco-logo-pattern.svg" alt="Binco" className="w-16 h-14 object-contain" />
         </Link>
 
         {/* Desktop right nav */}
