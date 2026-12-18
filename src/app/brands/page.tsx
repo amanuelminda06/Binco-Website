@@ -6,7 +6,7 @@ const hero = {
   eyebrow: "Our Portfolio",
   title: "Brands you love",
   body: "We distribute a portfolio of trusted local and international beverage brands — delivered cold, on time, across Ethiopia.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrCmMwzNvwtNwyaiL_Bblhr1RzJhU5TRHYl0hLIxO1dQii15PQiU2RM-bjRuiorKHMUzB-Ff6AX8kwdwzI61j7njwz0V_gWkimVrY8gkryHi01RImE7rSO2MV8Z4UsygFsMusDYrYwRwnpJPyl7ol0OkHiI-zlDUTNo5WpUFsnShSddAlmSVIcsHKz0CjPSLQbclF732Hn8lbIDTRsdPx5BOjxs3rlHKZWymYMSRMSZuYlOS3ss",
+  image: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=1200&q=80",
 };
 
 const cards = [

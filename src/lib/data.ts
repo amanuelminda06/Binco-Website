@@ -18,7 +18,7 @@ export const heroSlides = [
     number: "01",
     title: "Brands You Love",
     description: "Delivering Ethiopia's most trusted beverage brands to every corner of the nation.",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrCmMwzNvwtNwyaiL_Bblhr1RzJhU5TRHYl0hLIxO1dQii15PQiU2RM-bjRuiorKHMUzB-Ff6AX8kwdwzI61j7njwz0V_gWkimVrY8gkryHi01RImE7rSO2MV8Z4UsygFsMusDYrYwRwnpJPyl7ol0OkHiI-zlDUTNo5WpUFsnShSddAlmSVIcsHKz0CjPSLQbclF732Hn8lbIDTRsdPx5BOjxs3rlHKZWymYMSRMSZuYlOS3ss",
+    image: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=1200&q=80",
     ctaLabel: "Explore our brands",
     ctaHref: "/brands",
   },
@@ -26,7 +26,7 @@ export const heroSlides = [
     number: "02",
     title: "People Who Care",
     description: "A family-owned team of 850+ professionals committed to reliable service every day.",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
     ctaLabel: "Meet our team",
     ctaHref: "/about/overview#team",
   },
@@ -34,7 +34,7 @@ export const heroSlides = [
     number: "03",
     title: "Extensive Reach",
     description: "14 depots and a fleet built for Ethiopia — reaching 9,500+ customers nationwide.",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrDKgIeCsoiTLy5ag0P1Kson4bkYzQPxqjSuicF7pHOshNKwE9Nxfqr8wyJuxH0l1onWx1riW7ER0Iv2oY3B0zIEfJ0Yh-qFwlroO5fIwP4kd45bI59E_3sZNeG2S5PoRFftJgaid1WNYV0-uyjRXHxFx-ds7RoGXPU-Ag7pnnxPTGcmwZqfWwLxi_4VUUFeou-p5XibYAJ6sapm-2n5XpLngU735vTSWHjzmc_gJkoa4qnE",
+    image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80",
     ctaLabel: "See our network",
     ctaHref: "/about/distributors",
   },
@@ -42,7 +42,7 @@ export const heroSlides = [
     number: "04",
     title: "Read the Latest",
     description: "News, milestones, and stories from across the Binco family and the communities we serve.",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrAZSDDR_wj4J5_uO5IWHaDHx-IDTKOj4dH0zQLMohky2tnsuB8P1_oRgT98mVONDhbDKLFEAkj3ep8jEXDUQgsFhxDH8q9UhX1kWA-tMUjl7BPs-h-z1fOY7kjrGnotriA_fFKqmMdaMq8tyH3AtF7mdBoZqy7SxrTawJ9bVvtMr5SwATvq8DqOz5kb5SLsc0_Exk-8P1xCfB6BR04uLIYG-kxkNXiLLa-A-psATVHxMQ4",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
     ctaLabel: "Visit the newsroom",
     ctaHref: "/news",
   },
@@ -120,7 +120,7 @@ export const newsPosts = [
     ],
     category: "Operations",
     date: "Mar 10, 2026",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrAZSDDR_wj4J5_uO5IWHaDHx-IDTKOj4dH0zQLMohky2tnsuB8P1_oRgT98mVONDhbDKLFEAkj3ep8jEXDUQgsFhxDH8q9UhX1kWA-tMUjl7BPs-h-z1fOY7kjrGnotriA_fFKqmMdaMq8tyH3AtF7mdBoZqy7SxrTawJ9bVvtMr5SwATvq8DqOz5kb5SLsc0_Exk-8P1xCfB6BR04uLIYG-kxkNXiLLa-A-psATVHxMQ4",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
   },
   {
     slug: "binco-cares-clean-water-drive",
@@ -133,7 +133,7 @@ export const newsPosts = [
     ],
     category: "Binco Cares",
     date: "Feb 22, 2026",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrDwasvEUNZTxgjCzTyKpIjuTSqpNio13L5QTNnOtSSRUxplwypkdEMY8HT-1ZsYRtzfjYkGojr3OZK-UXaGwmu5wjjUNDyBpWTFyMPCwdJr4xYBvJOnOCtMuBk-4GmjQxbzNcebiln0KBrQyFE4E2lWltza7TAT53K6DYghTl7ZkapaDJ_31_9JkXrR_svTENwb8lUyZaZyR4If-1s7n_3c-d9bFbso_Xm7ouf98LQ4SYJAyXUtPQ",
+    image: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1200&q=80",
   },
   {
     slug: "binco-adds-200-delivery-jobs",
@@ -146,7 +146,7 @@ export const newsPosts = [
     ],
     category: "Careers",
     date: "Jan 15, 2026",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+    image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
   },
 ];
 
@@ -206,19 +206,19 @@ export const team = [
     name: "Abebe Tadesse",
     role: "Chief Executive Officer",
     bio: "Guiding Binco's family-owned vision and national brewery partnerships for over 20 years.",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrBeeBqAOWu9pv7pMXAwlECftQjwevwyAa18dXW-5KrwrnYdICKcL0vpI5eTWJFhcjPsZkt98Y2Qb0PECuSk2A3UeKiz91roA_En88c-mL9wrHg_-55ZjL1T5maIxgwUY_71Pe4x5PmGfS3oAP8WihOXu5oph1Eaf-fTnDN8HDPDIoIqgcUlI08Ilo5MgX95rEqet1K4g3UoD0fylAxi0P5jImpOIU47DW9mrw-LSTUWzS4",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80",
   },
   {
     name: "Tigist Mekonnen",
     role: "Chief Operating Officer",
     bio: "Overseeing 14 regional depots, cold-chain quality, and 9,500+ customer accounts nationwide.",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrB8b54fx-HQ_9YHzunfxCNhIWigtQH9f1zMIY9Na-olqUee7Z6OoNIg9zIgCD50NUJpWZDI2bS0bN7XM53x55kyxgjwD2LAkhF9Rfq-yvbcq5xNGklJk0YpEBeujmCozgODd_cnWLrD0M8E-LqyEow4UqBivPyKV2Vw2KtPio-Wfwlp4rrZ0VWj0RBMZwNu_1S9GkdX8VXOIBnWegoGmSiHSLLGNsYVhmii1epXLVwW3xA",
+    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80",
   },
   {
     name: "Dawit Girma",
     role: "Head of Fleet & Logistics",
     bio: "Leading daily route operations and our 850+ drivers and warehouse specialists across Ethiopia.",
-    image: "https://lh3.googleusercontent.com/aida/ALJJyrDcNRozDTU46W46PAIG0T-JSIW612kWcM6JP4OJYmbR_IKQqJLUbMe_zkq-w3WTH-5vU_HyUHllb28p3_yufsB-tcsMVEAql81ua5qmPu3IN9Tp9fJ7yTmR5RaUoooXhknbF2vO4EkJRDffsifrIcANL4WXYSjXZe_MdgyP5aEpSDXfN3MIuf8awKfeDA7zTGrMSBiX5Q-mXLqKUh4hf9Oft7Pq2Z2rJLaoB3NAwqyJsy8KcRWS3F4",
+    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80",
   },
 ];
 
@@ -236,7 +236,7 @@ export const homeCares = {
   body: "Our responsibility extends beyond every delivery route. Through Binco Cares, we invest in clean water access, solar-powered cold storage, and community resilience across Ethiopia.",
   ctaLabel: "See our impact",
   ctaHref: "/about/binco-cares",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrDwasvEUNZTxgjCzTyKpIjuTSqpNio13L5QTNnOtSSRUxplwypkdEMY8HT-1ZsYRtzfjYkGojr3OZK-UXaGwmu5wjjUNDyBpWTFyMPCwdJr4xYBvJOnOCtMuBk-4GmjQxbzNcebiln0KBrQyFE4E2lWltza7TAT53K6DYghTl7ZkapaDJ_31_9JkXrR_svTENwb8lUyZaZyR4If-1s7n_3c-d9bFbso_Xm7ouf98LQ4SYJAyXUtPQ",
+  image: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1200&q=80",
 };
 
 // Inner page "stacked cards" sections
@@ -247,7 +247,7 @@ export const aboutOverview: PageSection = {
   eyebrow: "Overview",
   title: "Who we are",
   body: "Binco is a family-owned beverage distributor built on trust, care, and a deep commitment to the communities we serve across Ethiopia.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+  image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
   cards: [
     { title: "Our Story", subtitle: "Family-owned since day one", body: "What began as a small family operation has grown into one of Ethiopia's most trusted beverage distribution networks — without ever losing the personal care that started it all." },
     { title: "Our Mission", subtitle: "Delivering refreshment, reliably", body: "We connect leading beverage brands with retailers and communities through a cold-chain network built for consistency, speed, and quality." },
@@ -259,7 +259,7 @@ export const whatWeDo: PageSection = {
   eyebrow: "Our Services",
   title: "What we do",
   body: "From warehouse to shelf, we handle every step of beverage distribution with care and precision.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrCmMwzNvwtNwyaiL_Bblhr1RzJhU5TRHYl0hLIxO1dQii15PQiU2RM-bjRuiorKHMUzB-Ff6AX8kwdwzI61j7njwz0V_gWkimVrY8gkryHi01RImE7rSO2MV8Z4UsygFsMusDYrYwRwnpJPyl7ol0OkHiI-zlDUTNo5WpUFsnShSddAlmSVIcsHKz0CjPSLQbclF732Hn8lbIDTRsdPx5BOjxs3rlHKZWymYMSRMSZuYlOS3ss",
+  image: "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=1200&q=80",
   cards: [
     { title: "Cold-Chain Distribution", subtitle: "Freshness guaranteed", body: "Our temperature-controlled fleet and storage keep every product cold from depot to door, protecting quality across Ethiopia's diverse climates." },
     { title: "Warehousing & Inventory", subtitle: "Organized for speed", body: "Regional depots positioned near key markets let us stock smarter, pick faster, and deliver on time — every day." },
@@ -272,7 +272,7 @@ export const distributorsPage: PageSection = {
   eyebrow: "Distributors & Reach",
   title: "Our network",
   body: "A national footprint built on local knowledge. Our depots bring trusted brands closer to customers across Ethiopia.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrDKgIeCsoiTLy5ag0P1Kson4bkYzQPxqjSuicF7pHOshNKwE9Nxfqr8wyJuxH0l1onWx1riW7ER0Iv2oY3B0zIEfJ0Yh-qFwlroO5fIwP4kd45bI59E_3sZNeG2S5PoRFftJgaid1WNYV0-uyjRXHxFx-ds7RoGXPU-Ag7pnnxPTGcmwZqfWwLxi_4VUUFeou-p5XibYAJ6sapm-2n5XpLngU735vTSWHjzmc_gJkoa4qnE",
+  image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80",
   cards: [
     { title: "Regional Depots", subtitle: "14 depots nationwide", body: "Strategically located depots keep our products close to market, reducing lead times and protecting cold-chain integrity." },
     { title: "Fleet & Routes", subtitle: "Built for Ethiopia", body: "Our growing fleet runs daily routes across cities and regions, reaching urban centers and emerging markets alike." },
@@ -284,7 +284,7 @@ export const bincoCaresPage: PageSection = {
   eyebrow: "Community Impact",
   title: "Binco Cares",
   body: "Our responsibility extends beyond every delivery route. We invest in the communities that welcome us every day.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrDwasvEUNZTxgjCzTyKpIjuTSqpNio13L5QTNnOtSSRUxplwypkdEMY8HT-1ZsYRtzfjYkGojr3OZK-UXaGwmu5wjjUNDyBpWTFyMPCwdJr4xYBvJOnOCtMuBk-4GmjQxbzNcebiln0KBrQyFE4E2lWltza7TAT53K6DYghTl7ZkapaDJ_31_9JkXrR_svTENwb8lUyZaZyR4If-1s7n_3c-d9bFbso_Xm7ouf98LQ4SYJAyXUtPQ",
+  image: "https://images.unsplash.com/photo-1509099836639-18ba1795216d?auto=format&fit=crop&w=1200&q=80",
   cards: [
     { title: "Clean Water Access", subtitle: "Solar-powered stations", body: "We fund and build solar-powered community water stations along our routes, bringing clean water closer to families." },
     { title: "Cold Storage for Communities", subtitle: "Reducing waste", body: "We support community cold-storage initiatives that help local businesses preserve goods and reduce spoilage." },
@@ -296,7 +296,7 @@ export const careersPage: PageSection = {
   eyebrow: "Careers",
   title: "Build your career at Binco",
   body: "Join a family-owned team that values care, reliability, and growth. We're always looking for people who want to make a difference.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrCuDy2sF3Y8Z_T1QNv8Bob6H6C8ZQmGQOAWWNWokR-XxTEpHrxVpaV1-Tr3L48Io6uEBQkx_7i1KTKN8E_r54P3lyhQlAlx-_dd7Gl-S6Keg6w0etwX98tIxNvyYBBg-YBKi1jQlV_SmTTxZCmPHlqGsZIyZNPKz34FX-eqI_AMwvqqk0NA8CiisYofYEoIcUbCgSlrIRCBal0ZyibF6J2LyJTmdZrEfHxDyLPYl1TkITfKX4o",
+  image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80",
   cards: [
     { title: "Grow With Us", subtitle: "Learning & development", body: "We invest in training and clear growth paths so every team member can build a lasting career." },
     { title: "A Team That Cares", subtitle: "Family-owned culture", body: "At Binco, you're not a number. We support each other and celebrate wins together." },
@@ -308,7 +308,7 @@ export const contactPage: PageSection = {
   eyebrow: "Contact Us",
   title: "Get in touch",
   body: "Have a question, want to partner with us, or need support? Our team is ready to help.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrDKgIeCsoiTLy5ag0P1Kson4bkYzQPxqjSuicF7pHOshNKwE9Nxfqr8wyJuxH0l1onWx1riW7ER0Iv2oY3B0zIEfJ0Yh-qFwlroO5fIwP4kd45bI59E_3sZNeG2S5PoRFftJgaid1WNYV0-uyjRXHxFx-ds7RoGXPU-Ag7pnnxPTGcmwZqfWwLxi_4VUUFeou-p5XibYAJ6sapm-2n5XpLngU735vTSWHjzmc_gJkoa4qnE",
+  image: "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=1200&q=80",
   cards: [
     { title: "Visit Us", subtitle: "Head Office", body: "Bole Road, Addis Ababa, Ethiopia. Come by and say hello." },
     { title: "Call or Email", subtitle: "We're here to help", body: "Phone: +251 11 000 0000\nEmail: info@binco.example" },

@@ -7,7 +7,7 @@ const hero = {
   eyebrow: "What's New",
   title: "Newsroom",
   body: "News, milestones, and stories from across the Binco family and the communities we serve.",
-  image: "https://lh3.googleusercontent.com/aida/ALJJyrAZSDDR_wj4J5_uO5IWHaDHx-IDTKOj4dH0zQLMohky2tnsuB8P1_oRgT98mVONDhbDKLFEAkj3ep8jEXDUQgsFhxDH8q9UhX1kWA-tMUjl7BPs-h-z1fOY7kjrGnotriA_fFKqmMdaMq8tyH3AtF7mdBoZqy7SxrTawJ9bVvtMr5SwATvq8DqOz5kb5SLsc0_Exk-8P1xCfB6BR04uLIYG-kxkNXiLLa-A-psATVHxMQ4",
+  image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
 };
 
 const cards = [

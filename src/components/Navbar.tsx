@@ -31,7 +31,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-light-surface/95 backdrop-blur border-b border-light-outline-variant">
-      <div className="max-w-7xl mx-auto px-4 sm:px-gutter-xl h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-gutter-xl h-20 flex items-center justify-between md:justify-center md:gap-gutter-xl">
         {/* Mobile: logo left */}
         <Link href="/" className="flex items-center gap-2 md:hidden" aria-label="Binco home">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -40,7 +40,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop left nav */}
-        <nav aria-label="Primary left" className="hidden md:flex items-center gap-gutter-lg flex-1">
+        <nav aria-label="Primary left" className="hidden md:flex items-center gap-gutter-lg">
           <div className="relative" ref={aboutRef}>
             <button
               type="button"
@@ -76,7 +76,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop right nav */}
-        <nav aria-label="Primary right" className="hidden md:flex items-center gap-gutter-lg flex-1 justify-end">
+        <nav aria-label="Primary right" className="hidden md:flex items-center gap-gutter-lg">
           <Link href="/careers" className="font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 transition-colors duration-state-change">Careers</Link>
           <Link href="/account" className="inline-flex items-center gap-2 font-label text-label-lg text-light-on-surface hover:text-light-primary py-2 transition-colors duration-state-change" aria-label="Account">
             <span className="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
